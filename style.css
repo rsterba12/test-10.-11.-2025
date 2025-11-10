@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body.info-page {
+    background-image: url('https://th.bing.com/th/id/R.497652bedd6badea08c9f5c051f6e1a9?rik=n9acVvUj%2f8Qkqw&riu=http%3a%2f%2f2.bp.blogspot.com%2f-asTJ6Jmr_Nk%2fUwofZfJYfLI%2fAAAAAAAAKAc%2fX99XSLuupXg%2fs1600%2fdragon%2bmyth.jpeg&ehk=gyf0KQQI%2fjgaoCw82RBXEV4rMGqEDWVEjOE93cPqhdM%3d&risl=&pid=ImgRaw&r=0'); /* změň název podle souboru */
+    background-size: cover;            /* obrázek pokryje celou stránku */
+    background-position: center;       /* obrázek bude vycentrovaný */
+    background-repeat: no-repeat;      /* žádné opakování */
+    background-attachment: fixed;      /* obrázek zůstane při scrollování na místě */
+
+    color: white;                      /* text kontrastní na obrázku */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.form-page {
+    background: url('dragon.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+main {
+    padding: 40px;
+    background-color: rgba(0, 0, 0, 0.5); /* poloprůhledné černé pozadí */
+    max-width: 1000px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+
+form {
+    background-color: rgba(0, 0, 255, 0.2);
+    border: 2px solid black;
+    padding: 20px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 8px;
+    color: black;
+}
+
+fieldset {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+fieldset.ucet {
+    background-color: rgba(0, 0, 0, 0.1);
+    border: 2px solid #000;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, button {
+    margin-top: 5px;
+}
+
+button {
+    padding: 8px 16px;
+    border: none;
+    background-color: darkblue;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #0000cc;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.button:hover {
+    background: #3333ff;
+}
+.info-page {
+    background: url('flame.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: rgb(228, 8, 8);
+    text-align: center;
+    padding: 40px;
+}
